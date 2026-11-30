@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mailkeep: Privacy Policy</title>
+  <meta name="description" content="Mailkeep, the email archive viewer for Windows: your emails stay on your PC. Mailkeep collects nothing.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #F5FAFF; --ink: #14233A; --muted: #55657A; --accent: #0A64B4; --line: #D9E6F2; --card: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0E1824; --ink: #E8F1FA; --muted: #9FB2C6; --accent: #6CC0FF; --line: #24364A; --card: #142232; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.7 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 20px 72px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+    header img { width: 40px; height: 40px; }
+    .brand { font-weight: 600; font-size: 15px; letter-spacing: .02em; color: var(--muted); }
+    h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+    .updated { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
+    .short { font-size: 21px; line-height: 1.5; margin: 0 0 36px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 21px; margin: 36px 0 8px; }
+    ul { padding-left: 1.2em; }
+    li { margin: 6px 0; }
+    code { font: 15px Consolas, "Cascadia Mono", monospace; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .contact { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; }
+    .contact p { margin: 4px 0; }
+    footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.svg" alt="">
+    <span class="brand">Mailkeep · open PST files and email archives on Windows</span>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 30 November 2026 · Publisher: PaperKite</p>
+
+  <p class="short">Your emails stay on your PC. Mailkeep does not collect, send or share any of your data.</p>
+
+  <h2>What Mailkeep does with your emails</h2>
+  <p>Mailkeep opens the email archives and files you choose (for example .pst, .ost, .mbox, .eml or .msg files) so that
+  you can read, search and save them. It only ever <strong>reads</strong> these files and never changes them.</p>
+  <p>To make searching fast, Mailkeep keeps a search index on your PC, in your own Windows user folder
+  (<code>%LOCALAPPDATA%\Mailkeep</code>). Your stars, tags, notes, saved searches and settings are kept there too. You
+  can delete the search data at any time in Settings, and uninstalling Mailkeep removes all of it.</p>
+
+  <h2>What Mailkeep sends over the internet</h2>
+  <p><strong>Nothing of yours.</strong> The one exception: when you buy, restore or check Mailkeep Pro, Windows'
+  Microsoft Store service talks to Microsoft to confirm your purchase. That is handled by Microsoft under the
+  <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Mailkeep receives only
+  whether Pro is owned. We (PaperKite) have no servers and never receive your emails or any information about how you
+  use the app.</p>
+  <ul>
+    <li>No account or sign-in.</li>
+    <li>No analytics, telemetry, crash reporting or advertising.</li>
+    <li>Pictures stored on the internet (remote images) inside emails are <strong>not</strong> loaded unless you choose
+    "Show images" for that email. Tracking pixels are always blocked.</li>
+    <li>Links in emails open in your own web browser only after you confirm.</li>
+  </ul>
+
+  <h2>Files you save</h2>
+  <p>Files you export (PDFs, attachments, spreadsheets and so on) are written only to the folder you choose. They are
+  readable copies of your emails, so keep them somewhere private.</p>
+
+  <h2>Children</h2>
+  <p>Mailkeep is a general-purpose tool and does not collect information from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy ever changes, the new version will be published at this address with a new date.</p>
+
+  <h2 id="support">Contact and support</h2>
+  <div class="contact">
+    <p><strong>PaperKite</strong></p>
+    <p>Email: <a href="mailto:adithyakrishnan.vinod@gmail.com?subject=Mailkeep">adithyakrishnan.vinod@gmail.com</a></p>
+    <p>For questions about privacy, help with the app, or a problem with Mailkeep Pro. Please don't send copies of your
+    emails or archive files unless we ask for them.</p>
+  </div>
+
+  <footer>© 2026 PaperKite · Mailkeep</footer>
+</main>
+</body>
+</html>
